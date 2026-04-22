@@ -1,0 +1,166 @@
+{
+  "domain": "mail.yandex.ru",
+  "name": "yandex",
+  "pages": [
+    {
+      "url": "https://mail.yandex.ru/",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "div",
+          "role": "unknown",
+          "description": "div element",
+          "confidence": 1,
+          "successCount": 150,
+          "failureCount": 3,
+          "lastUsed": "2026-04-22T18:22:57.644Z",
+          "patterns": [
+            "div",
+            "span:has-text(\"Это спам!\")",
+            "div:has-text(\"Мои папки\")",
+            "[aria-label=\"Выбрано, Входящие, папка, 241 новое письмо, 252 письма\"]",
+            "[aria-label=\"Яндекс ID , noreply@id.yandex.ru, Письмо от сервиса Яндекса\"]",
+            "[aria-label=\"Яндекс Плюс, info@plus.yandex.ru, Письмо от сервиса Яндекса\"]"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Алису Проподключить\")",
+          "role": "button",
+          "description": "text: \"Алису Проподключить\"",
+          "confidence": 1,
+          "successCount": 39,
+          "failureCount": 6,
+          "lastUsed": "2026-04-22T18:05:49.450Z",
+          "patterns": [
+            "button:has-text(\"Алису Проподключить\")",
+            "#delete",
+            "[aria-label=\"Ещё\"]",
+            "[aria-label=\"Закрыть\"]",
+            "button:has-text(\"Отмена\")",
+            "button:has-text(\"Удалить\")",
+            "button:has-text(\"Архивировать\")",
+            "[aria-label=\"Все непрочитанные, фильтр, 281 письмо\"]",
+            "a:has-text(\"Написать\")",
+            "[aria-label=\"Аккаунт\"]"
+          ]
+        },
+        {
+          "selector": "[aria-label=\"Выбрано, Входящие, папка, 290 новых писем, 295 писем\"]",
+          "role": "link",
+          "description": "text: \"Выбрано, Входящие, папка, 290 новых писем, 295 пис\", aria: \"Выбрано, Входящие, папка, 290 новых писем, 295 писем\"",
+          "confidence": 1,
+          "successCount": 109,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:22:29.427Z",
+          "patterns": [
+            "[aria-label=\"Выбрано, Входящие, папка, 290 новых писем, 295 писем\"]",
+            "[aria-label=\"Почта\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 289 новых писем, 295 писем\"]",
+            "[aria-label=\"Входящие, папка, 287 новых писем\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 287 новых писем, 294 письма\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 286 новых писем, 294 письма\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 285 новых писем, 294 письма\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 284 новых письма, 294 письма\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 281 новое письмо, 288 писем\"]",
+            "[aria-label=\"Спам, папка\"]",
+            "a:has-text(\"след.\")",
+            "[aria-label=\"Выбрано, Входящие, папка, 246 новых писем, 253 письма\"]",
+            "a:has-text(\"12 марта в 23:09\")",
+            "[aria-label=\"Выбрано, Входящие, папка, 245 новых писем, 253 письма\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 243 новых письма, 252 письма\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 242 новых письма, 252 письма\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 240 новых писем, 252 письма\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 240 новых писем, 251 письмо\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 239 новых писем, 250 писем\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 238 новых писем, 249 писем\"]",
+            "a",
+            "[aria-label=\"Выбрано, Входящие, папка, 236 новых писем, 246 писем\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 236 новых писем, 245 писем\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 235 новых писем, 242 письма\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 233 новых письма, 241 письмо\"]",
+            "a:has-text(\"пред.\")",
+            "[aria-label=\"Выбрано, Входящие, папка, 231 новое письмо, 239 писем\"]",
+            "[aria-label=\"Заметки\"]",
+            "[aria-label=\"Выбрано, Входящие, папка, 230 новых писем, 239 писем\"]"
+          ]
+        },
+        {
+          "selector": "[aria-label=\"Добавить метку\"]",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить метку\", aria: \"Добавить метку\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T08:40:30.757Z",
+          "patterns": [
+            "[aria-label=\"Добавить метку\"]"
+          ]
+        },
+        {
+          "selector": "[placeholder=\"Поиск\"]",
+          "role": "search",
+          "description": "text: \"Поиск\", placeholder: \"Поиск\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T16:54:30.566Z",
+          "patterns": [
+            "[placeholder=\"Поиск\"]",
+            "[aria-label=\"search\"]"
+          ]
+        },
+        {
+          "selector": "a",
+          "role": "checkout",
+          "description": "text: \"Закажите свежие продукты без квеста по супермаркет\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:09:03.103Z",
+          "patterns": [
+            "a"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T18:23:36.988Z",
+      "visitCount": 468
+    },
+    {
+      "url": "https://mail.yandex.ru/inbox",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Войти\")",
+          "role": "link",
+          "description": "text: \"Войти\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T08:17:47.625Z",
+          "patterns": [
+            "a:has-text(\"Войти\")",
+            "a:has-text(\"Почта\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T08:17:47.625Z",
+      "visitCount": 2
+    }
+  ],
+  "commonPatterns": {
+    "searchField": [
+      "[placeholder=\"Поиск\"]"
+    ],
+    "addToCartButton": [
+      "[aria-label=\"Добавить метку\"]",
+      "a:has-text(\"Добавить ящик\")"
+    ]
+  },
+  "version": 1,
+  "createdAt": "2026-04-21T09:01:44.867Z",
+  "updatedAt": "2026-04-22T18:23:36.988Z"
+}

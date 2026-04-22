@@ -1,0 +1,19 @@
+{
+  "domain": "yandex.ru",
+  "name": "yandex",
+  "pages": [
+    {
+      "url": "https://yandex.ru/project/browser/general/n/55",
+      "pageType": "home",
+      "elements": [],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T11:33:11.228Z",
+      "visitCount": 2
+    }
+  ],
+  "commonPatterns": {},
+  "version": 1,
+  "createdAt": "2026-04-22T11:33:02.186Z",
+  "updatedAt": "2026-04-22T11:33:11.228Z"
+}

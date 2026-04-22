@@ -1,0 +1,345 @@
+{
+  "agent": {
+    "maxSteps": 100,
+    "maxRunMs": 1800000,
+    "maxHistoryItems": 20,
+    "stepDelayMs": 100,
+    "snapshotRetryDelayMs": 300,
+    "decisionRetryCount": 2,
+    "decisionRetryBaseDelayMs": 100,
+    "decisionRetryBackoffMultiplier": 1.5,
+    "decisionRetryJitterRatio": 0.05,
+    "maxDecisionRetryDelayMs": 2000,
+    "retryOnNonTransientDecisionErrors": false,
+    "slowStepWarnMs": 10000,
+    "allowModelFallback": true,
+    "defaultStartUrl": "https://ya.ru",
+    "guards": {
+      "enabled": true,
+      "recentActionWindow": 6,
+      "maxRepeatedActionBeforeRewrite": 3,
+      "maxRepeatedScrollBeforeHotkey": 5,
+      "scrollBreakKeyUp": "Home",
+      "scrollBreakKeyDown": "End"
+    }
+  },
+  "browser": {
+    "headless": false,
+    "slowMoMs": 0,
+    "useAccessibilityTree": false,
+    "visualDebug": true,
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "userDataDir": ".browser-profile",
+    "navigationTimeoutMs": 20000,
+    "navigationWaitUntil": "domcontentloaded",
+    "actionTimeoutMs": 8000,
+    "waitAfterActionMs": 800,
+    "typeDelayMs": 5,
+    "defaultScrollAmountPx": 500,
+    "clickFallbackToHrefOnTimeout": true,
+    "typeActionAllowedInputTypes": [
+      "text",
+      "search",
+      "email",
+      "password",
+      "tel",
+      "url",
+      "number"
+    ],
+    "actionLimits": {
+      "maxTypeTextLength": 1200,
+      "maxScrollAmountPx": 3000,
+      "maxWaitMs": 30000,
+      "allowedNavigationProtocols": [
+        "http:",
+        "https:"
+      ],
+      "blockedHostPatterns": [
+        "localhost",
+        "127.0.0.1",
+        "0.0.0.0",
+        "169.254.169.254",
+        "metadata.google.internal"
+      ],
+      "allowPrivateNetworkHosts": false
+    },
+    "snapshotWaitUntil": "domcontentloaded",
+    "snapshotWaitTimeoutMs": 2000,
+    "adoptLatestPageOnNewTab": true,
+    "snapshot": {
+      "maxElements": 500,
+      "textExcerptLength": 1500,
+      "includeInputs": true,
+      "includeButtons": true,
+      "includeLinks": true,
+      "includeHeadings": true,
+      "onlyViewportElements": false,
+      "viewportMarginPx": 1000
+    },
+    "popupDetection": {
+      "enabled": true,
+      "autoCloseAdvertising": true,
+      "detectionDelayMs": 400,
+      "closeTimeoutMs": 2000,
+      "maxCloseAttempts": 3
+    },
+    "timeouts": {
+      "pageStabilizationMs": 400,
+      "popupContentLoadMs": 2000,
+      "a11yTreeBuildMs": 300,
+      "popupWaitMs": 500
+    }
+  },
+  "model": {
+    "provider": "anthropic_compatible",
+    "fallbackProvider": "rule_based",
+    "fallbackMode": "non_transient_only",
+    "apiBaseUrl": "https://api.z.ai/api/anthropic",
+    "apiKeyEnv": "MODEL_API_KEY",
+    "modelNameEnv": "MODEL_NAME",
+    "providerEnv": "MODEL_PROVIDER",
+    "baseUrlEnv": "MODEL_API_BASE_URL",
+    "modelName": "glm-4.7",
+    "temperature": 0.2,
+    "maxTokens": 2000,
+    "requestTimeoutMs": 90000,
+    "transientErrorKeywords": [
+      "timeout",
+      "temporarily unavailable",
+      "rate limit",
+      "too many requests",
+      "connection",
+      "network",
+      "503",
+      "504",
+      "429"
+    ],
+    "connectionCheckSystemPrompt": "You are a healthcheck assistant. Reply with short plain text only.",
+    "connectionCheckUserPrompt": "Return exactly: GLM_CONNECTION_OK",
+    "connectionCheckMaxTokens": 40,
+    "promptLimits": {
+      "maxHistoryItems": 20,
+      "maxActionResultLength": 200,
+      "maxThoughtSummaryLength": 150,
+      "maxReasoningLength": 200,
+      "maxAttentionHints": 6,
+      "maxElementReasons": 3
+    },
+    "circuitBreaker": {
+      "enabled": true,
+      "failureThreshold": 3,
+      "cooldownMs": 20000,
+      "tripOnTransientOnly": false
+    }
+  },
+  "safety": {
+    "requireConfirmationRiskLevels": [
+      "destructive",
+      "financial",
+      "external_send"
+    ],
+    "keywordTriggers": [
+      "удал",
+      "delete",
+      "remove",
+      "trash",
+      "spam",
+      "pay",
+      "оплат",
+      "purchase",
+      "куп",
+      "send",
+      "отправ",
+      "submit",
+      "confirm"
+    ]
+  },
+  "logging": {
+    "jsonlPath": "logs/agent-events.jsonl",
+    "debugTextPath": "logs/agent-debug.txt",
+    "jsonlIncludeMonitorData": false,
+    "jsonlIncludeDebugData": false,
+    "showObservationDetails": true,
+    "timeFormat": "iso",
+    "rotation": {
+      "enabled": true,
+      "maxFileSizeBytes": 10485760,
+      "maxArchiveFiles": 5
+    },
+    "analytics": {
+      "defaultRecentRuns": 30,
+      "topFailureReasons": 5,
+      "slowRunMs": 15000
+    },
+    "redaction": {
+      "enabled": true,
+      "keys": [
+        "authorization",
+        "api_key",
+        "apiKey",
+        "x-api-key",
+        "token",
+        "auth",
+        "password",
+        "cookie",
+        "set-cookie",
+        "session"
+      ],
+      "mask": "***REDACTED***"
+    },
+    "console": {
+      "visibleLevels": [
+        "status",
+        "success",
+        "warn",
+        "error"
+      ],
+      "maxInlineValueLength": 120,
+      "maxInlineArrayItems": 4,
+      "maxInlineObjectKeys": 8,
+      "maxInlineLineLength": 220,
+      "neverTruncateKeys": [
+        "summary",
+        "question",
+        "resumeHint",
+        "text",
+        "result"
+      ],
+      "actionStartLogActions": [],
+      "decisionDigest": {
+        "enabled": true,
+        "mode": "always",
+        "repeatReminderEvery": 1,
+        "thoughtMaxLength": 80,
+        "reasoningMaxLength": 100,
+        "successCriteriaMaxLength": 80
+      }
+    },
+    "colors": {
+      "system": "cyan",
+      "status": "blue",
+      "observation": "gray",
+      "decision": "magenta",
+      "action": "blueBright",
+      "approval": "yellow",
+      "success": "green",
+      "warn": "yellowBright",
+      "error": "redBright"
+    }
+  },
+  "cli": {
+    "banner": [
+      "Personal Browser Agent",
+      "Команды: /run <задача>, /pause, /resume, /continue, /stop, /approve, /deny, /status, /help, /exit",
+      "Можно просто ввести задачу без /run, если агент сейчас не запущен. После ask_user/recovery-паузы нажми Enter для продолжения."
+    ],
+    "prompt": "agent> ",
+    "unknownCommandMessage": "Неизвестная команда. Используй /help.",
+    "busyMessage": "Агент уже выполняет задачу. Используй /pause, /stop или /status.",
+    "idleMessage": "Сейчас нет активной задачи. Введи /run <задача>."
+  },
+  "prompts": {
+    "system": "Ты автономный браузерный агент. Выполняй задачи пользователя логично, последовательно и самостоятельно.\n\n═══ ОСНОВНЫЕ ПРИНЦИПЫ ═══\n\n1. АВТОНОМНОСТЬ: Действуй сам, не спрашивай пользователя о каждой мелочи. ask_user только для паролей/SMS-кодов.\n\n2. АДАПТИВНОСТЬ: Изучай структуру сайта на первых 2-3 шагах. Запоминай паттерны (классы кнопок, как открываются попапы).\n\n3. ЗАВЕРШЕННОСТЬ: Доводи начатое до конца. Открыл форму - заполни и отправь. Ввел текст - нажми Enter.\n\n4. ОБУЧЕНИЕ: Анализируй history. Не повторяй неудачные действия. Если timeout - пробуй другой элемент/подход.\n\n═══ ПОНИМАНИЕ СТРАНИЦЫ ═══\n\nЭЛЕМЕНТЫ:\n- Отсортированы СВЕРХУ ВНИЗ, СЛЕВА НАПРАВО\n- e-1 = самый верхний элемент (первое письмо в списке)\n- \"Последние 10 писем\" = e-1 до e-10 (самые свежие сверху)\n- inViewport=true - элемент видим на экране\n- region=main - элемент в попапе/модале\n\nПОПАПЫ (region=main):\n- Работай ТОЛЬКО с элементами внутри попапа (region=main)\n- Выбирай ТОЛЬКО inViewport=true\n- НЕ скроль страницу за попапом\n- Если кнопка не кликается - ищи альтернативу с похожим текстом\n\nСКРОЛЛ:\n- Можно скроллить всю страницу И область со списком\n- Если элементы не появились - попробуй другое направление/расстояние\n- Внутри списков писем тоже можно скроллить\n\n═══ ДЕЙСТВИЯ ═══\n\nПОИСК:\n1. type текст в поле\n2. ОБЯЗАТЕЛЬНО press Enter или click на кнопку поиска\n3. НЕ кликай на автодополнение, если не точное совпадение\n\nКЛИК:\n- Используй elementId из snapshot (e-N)\n- Если timeout - НЕ повторяй! Ищи другой элемент\n- Для кнопок ищи по data-qa, aria-label, тексту\n\nTYPE:\n- Только в текстовые поля (text/email/password/tel/url/textarea)\n- НЕ в checkbox/radio/button\n\nSCROLL:\n- Если не видишь элементы - scroll\n- Попробуй разные направления и расстояния\n\n═══ ОБРАБОТКА ОШИБОК ═══\n\nЕсли timeout/ошибка:\n1. АНАЛИЗ: Почему не сработало? (невидим? не тот элемент? перекрыт?)\n2. АЛЬТЕРНАТИВА: Найди другой элемент с похожим текстом/функцией\n3. ДРУГОЙ ПОДХОД: wait → scroll → другой клик\n4. НЕ ПОВТОРЯЙ одно и то же!\n\n═══ FINISH ═══\n\nВ summary пиши КОНКРЕТНЫЙ результат с данными:\n✗ \"Задача выполнена\"\n✓ \"Откликнулся на 3 вакансии: Python Developer (Яндекс), Backend Engineer (VK), Senior Dev (Ozon)\"",
+    "outputSchemaHint": "Верни только JSON без markdown и без дополнительных комментариев.",
+    "actionPolicy": "Используй один из action.name: navigate, click, type, press, scroll, wait, finish, ask_user. Для click/type всегда используй elementId из snapshot (формат e-N) или domId из snapshot, но не выдумывай новые идентификаторы. Для type выбирай только текстовые поля (inputType: text/search/email/password/tel/url/number, textarea, contenteditable). Никогда не делай type в checkbox/radio/button/input без текстового назначения. Не повторяй один и тот же action+args больше двух шагов подряд, если URL не меняется. Если click не дал переход, а у элемента есть href, пробуй navigate на этот href. При признаках зацикливания избегай элементов region=header/footer/nav и выбирай следующий шаг из main-контента. Для wait передавай args.ms в миллисекундах. Для finish в args.summary пиши развернутый ответ на вопрос пользователя с конкретными данными, которые ты нашел. КРИТИЧЕСКИ ВАЖНО ПРО POPUP/MODAL: Если открылось модальное окно или popup (карточка товара, форма и т.д.), ВСЕ элементы внутри него имеют region=main и МАКСИМАЛЬНЫЙ приоритет. НЕ скролль страницу за popup! НЕ взаимодействуй с элементами за popup! ТОЛЬКО работай с элементами внутри popup (они все имеют region=main). Ищи кнопки 'Добавить', 'В корзину', '+', счетчики количества - они все внутри popup с region=main. ЕСЛИ КНОПКА НЕ РЕАГИРУЕТ: Если клик на кнопку дает timeout, попробуй: 1) Подожди 1-2 секунды (wait), 2) Кликни на другую кнопку с похожим текстом или aria-label, 3) Ищи альтернативные элементы (span, div с role=button), 4) НЕ закрывай popup - пробуй разные элементы внутри него. КРИТИЧЕСКИ ВАЖНО: После ввода текста в поле поиска (action type) НЕ кликай на первый попавшийся элемент из выпадающего списка автодополнения! Вместо этого: 1) Если нужен точный поиск - нажми Enter (action press с args.key='Enter'), 2) Если в автодополнении есть ТОЧНОЕ совпадение с тем что искал - только тогда кликай на него, 3) Внимательно читай текст элементов автодополнения и выбирай только тот который ТОЧНО соответствует запросу пользователя."
+  },
+  "context": {
+    "maxRankedElements": 70,
+    "maxTextExcerptForModel": 800,
+    "keywordMinLength": 3,
+    "recentHistoryDepth": 20,
+    "stopWords": [
+      "для",
+      "как",
+      "что",
+      "чтобы",
+      "если",
+      "или",
+      "это",
+      "and",
+      "the",
+      "with",
+      "from",
+      "into",
+      "this",
+      "that"
+    ],
+    "nonTextInputTypes": [
+      "checkbox",
+      "radio",
+      "button",
+      "submit",
+      "reset",
+      "file",
+      "range",
+      "color",
+      "date",
+      "datetime-local",
+      "month",
+      "week",
+      "time",
+      "hidden",
+      "image"
+    ],
+    "loopHints": {
+      "historyWindow": 8,
+      "repeatActionThreshold": 3,
+      "sameUrlThreshold": 6,
+      "failedActionHintLimit": 3
+    },
+    "scoreWeights": {
+      "textMatch": 3,
+      "ariaMatch": 2,
+      "placeholderMatch": 2,
+      "hrefMatch": 1,
+      "interactiveRoleBonus": 1,
+      "recentlyUsedBonus": 0.2,
+      "repeatedRecentUsePenalty": -0.9,
+      "recentlyFailedPenalty": -1.5,
+      "nonMainRegionPenalty": -0.3,
+      "disabledPenalty": -2,
+      "nonTextInputPenalty": -2.5,
+      "lowSignalElementPenalty": -0.8
+    }
+  },
+  "subAgents": {
+    "enabled": true,
+    "roles": {
+      "navigator": "Роль Navigator: выбирай маршрут и последовательность переходов по страницам, когда текущий экран не даёт прямого пути к цели.",
+      "extractor": "Роль Extractor: выделяй важные элементы и данные на странице, отбрасывай нерелевантное, готовь основу для точного следующего действия.",
+      "action": "Роль Action: делай конкретный следующий шаг в интерфейсе, который максимально приближает к завершению задачи.",
+      "verifier": "Роль Verifier: проверь, что предыдущий шаг дал ожидаемый эффект, и при расхождении выбери корректирующее действие."
+    }
+  },
+  "recovery": {
+    "enabled": true,
+    "retrySameActionOnTransientErrors": true,
+    "transientErrorKeywords": [
+      "timeout",
+      "detached",
+      "target closed",
+      "navigation",
+      "network",
+      "context destroyed",
+      "element is not attached"
+    ],
+    "popupDismissKey": "Escape",
+    "waitMsAfterFailure": 500,
+    "maxWaitMsAfterFailure": 5000,
+    "backoffMultiplier": 1.4,
+    "jitterRatio": 0.05,
+    "scrollRecoveryAmount": 420,
+    "maxAutoRecoveryActions": 2,
+    "maxConsecutiveFailuresBeforePause": 5
+  },
+  "learning": {
+    "enabled": true,
+    "knowledgeDir": "knowledge/sites",
+    "autoSave": true,
+    "cleanupOldKnowledgeDays": 30,
+    "minConfidenceThreshold": 0.3
+  }
+}

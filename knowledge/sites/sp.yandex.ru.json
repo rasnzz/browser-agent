@@ -1,0 +1,19 @@
+{
+  "domain": "sp.yandex.ru",
+  "name": "yandex",
+  "pages": [
+    {
+      "url": "https://sp.yandex.ru/promocode-reward",
+      "pageType": "home",
+      "elements": [],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T18:09:15.853Z",
+      "visitCount": 1
+    }
+  ],
+  "commonPatterns": {},
+  "version": 1,
+  "createdAt": "2026-04-22T18:09:15.853Z",
+  "updatedAt": "2026-04-22T18:09:15.853Z"
+}

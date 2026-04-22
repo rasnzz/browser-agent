@@ -1,0 +1,2143 @@
+{
+  "domain": "hh.ru",
+  "name": "hh",
+  "pages": [
+    {
+      "url": "https://hh.ru/",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "button",
+          "role": "button",
+          "description": "button element",
+          "confidence": 1,
+          "successCount": 17,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T15:18:22.893Z",
+          "patterns": [
+            "button",
+            "button:has-text(\"Найти\")",
+            "a:has-text(\"1Откликнитесь ещё 1 разК вакансиям\")",
+            "a:has-text(\"27Продолжайте откликаться!Смотреть\")",
+            "[aria-label=\"Скрыть\"]",
+            "button:has-text(\"Скрыть эту вакансию\")"
+          ]
+        },
+        {
+          "selector": "#a11y-search-input",
+          "role": "search",
+          "description": "text: \"Поиск по вакансиям\", aria: \"Поиск по вакансиям\"",
+          "confidence": 1,
+          "successCount": 23,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T17:44:25.689Z",
+          "patterns": [
+            "#a11y-search-input",
+            "[aria-label=\"Поиск по вакансиям\"]"
+          ]
+        },
+        {
+          "selector": "div:has-text(\"AI-инженер\")",
+          "role": "unknown",
+          "description": "text: \"AI-инженер\"",
+          "confidence": 1,
+          "successCount": 8,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:58:34.675Z",
+          "patterns": [
+            "div:has-text(\"AI-инженер\")"
+          ]
+        },
+        {
+          "selector": "a:has-text(\"Резюме и профиль7\")",
+          "role": "link",
+          "description": "text: \"Резюме и профиль7\"",
+          "confidence": 1,
+          "successCount": 34,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:23:50.817Z",
+          "patterns": [
+            "a:has-text(\"Резюме и профиль7\")",
+            "a:has-text(\"Резюме и профиль8\")",
+            "a:has-text(\"Резюме и профиль9\")",
+            "a:has-text(\"Просмотры резюме+9\")",
+            "a:has-text(\"Резюме и профиль\")",
+            "a:has-text(\"Специалист по внедрению ИИ\")",
+            "a:has-text(\"Резюме и профиль\")",
+            "a:has-text(\"Резюме и профиль2\")",
+            "a:has-text(\"Резюме и профиль4\")",
+            "a:has-text(\"Резюме и профиль5\")",
+            "a:has-text(\"Просмотры резюме+5\")"
+          ]
+        }
+      ],
+      "navigation": {
+        "toSearch": "https://hh.ru/search/vacancy?text=AI-инженер"
+      },
+      "popups": [],
+      "lastVisited": "2026-04-22T18:23:50.817Z",
+      "visitCount": 112
+    },
+    {
+      "url": "https://hh.ru/search/vacancy",
+      "pageType": "search",
+      "elements": [
+        {
+          "selector": "div",
+          "role": "button",
+          "description": "text: \"Сейчас смотрит 1 человекCV Engineer - Team Lead (И\"",
+          "confidence": 1,
+          "successCount": 115,
+          "failureCount": 3,
+          "lastUsed": "2026-04-22T18:36:53.402Z",
+          "patterns": [
+            "div",
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Вакансии\")",
+            "button:has-text(\"Откликнуться\")",
+            "[aria-label=\"Отмена\"]",
+            "button:has-text(\"Найти\")",
+            "button:has-text(\"Сгенерировать\")",
+            "button:has-text(\"Все равно откликнуться\")",
+            "[aria-label=\"Скрыть\"]"
+          ]
+        },
+        {
+          "selector": "#a11y-search-input",
+          "role": "search",
+          "description": "text: \"Поиск по вакансиям\", aria: \"Поиск по вакансиям\"",
+          "confidence": 1,
+          "successCount": 43,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:33:23.825Z",
+          "patterns": [
+            "#a11y-search-input",
+            "[aria-label=\"Поиск по вакансиям\"]",
+            "button:has-text(\"Поиск\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 1,
+          "successCount": 20,
+          "failureCount": 9,
+          "lastUsed": "2026-04-22T18:32:08.311Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "a:has-text(\"Резюме и профиль7\")",
+          "role": "link",
+          "description": "text: \"Резюме и профиль7\"",
+          "confidence": 1,
+          "successCount": 47,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:32:52.648Z",
+          "patterns": [
+            "a:has-text(\"Резюме и профиль7\")",
+            "a:has-text(\"AI-first DevOps (+Python)\")",
+            "a",
+            "a:has-text(\"Резюме и профиль9\")",
+            "a:has-text(\"Prompt Engineer (LLM, ChatGPT, GPT)\")",
+            "a:has-text(\"Data Engineer/ Инженер по автоматизации\")",
+            "a:has-text(\"Резюме и профиль\")",
+            "a:has-text(\"Инженер-разработчик (Python, Vibe Coding)\")",
+            "a:has-text(\"ML Engineer (Medical Imaging)\")",
+            "a:has-text(\"Data Scientist (Разработка RnD-решений)\")",
+            "a:has-text(\"Резюме и профиль2\")",
+            "a:has-text(\"AI Solutions Engineer\")",
+            "a:has-text(\"ML Инженер\")",
+            "a:has-text(\"Резюме и профиль4\")",
+            "a:has-text(\"AI Разработчик\")",
+            "a:has-text(\"Machine Learning Engineer / ML-инженер\")",
+            "a:has-text(\"Junior Fullstack Developer (AI-first)\")",
+            "a:has-text(\"Инженер данных\")",
+            "a:has-text(\"ML-инженер\")",
+            "a:has-text(\"ML Engineer / AI Harness Engineer\")",
+            "a:has-text(\"Резюме и профиль5\")",
+            "a:has-text(\"AI/ML-инженер\")",
+            "a:has-text(\"AI-специалист / Стажёр в AI-команду\")",
+            "a:has-text(\"AI Инженер / Интегратор ИИ\")",
+            "a:has-text(\"Резюме и профиль6\")",
+            "a:has-text(\"AI Automation Engineer\")",
+            "a:has-text(\"Middle AI Agent Engineer (SberAI)\")",
+            "a:has-text(\"ML Engineer / Инженер машинного обучения\")",
+            "a:has-text(\"Инженер по автоматизации (n8n + AI / LLM)\")",
+            "a:has-text(\"AI Low-code Инженер\")",
+            "a:has-text(\"Резюме и профиль8\")",
+            "a:has-text(\"IT-инженер / интегратор\")",
+            "a:has-text(\"RAG-Engineer (MWS AI)\")",
+            "a:has-text(\"Отклики2\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 1,
+          "successCount": 25,
+          "failureCount": 1,
+          "lastUsed": "2026-04-22T18:27:24.506Z",
+          "patterns": [
+            "textarea",
+            "div:has-text(\"AI инженер\")",
+            "div:has-text(\"AI-инженер\")"
+          ]
+        }
+      ],
+      "navigation": {
+        "toSearch": "https://hh.ru/search/vacancy?text=AI-инженер&resume=8ebd2b62ff1044d4900039ed1f744f48516c6f"
+      },
+      "popups": [],
+      "lastVisited": "2026-04-22T18:36:53.402Z",
+      "visitCount": 384
+    },
+    {
+      "url": "https://hh.ru/vacancy/131519069",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Резюме и профиль4\")",
+          "role": "link",
+          "description": "text: \"Резюме и профиль4\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T08:26:01.162Z",
+          "patterns": [
+            "a:has-text(\"Резюме и профиль4\")"
+          ]
+        },
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T09:00:23.396Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.3,
+          "successCount": 0,
+          "failureCount": 1,
+          "lastUsed": "2026-04-21T08:59:57.588Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-21T09:00:23.396Z",
+      "visitCount": 3
+    },
+    {
+      "url": "https://hh.ru/applicant/resumes",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a",
+          "role": "price",
+          "description": "text: \"Постоянная работаPython-разработчик80 000 ₽ · Удал\"",
+          "confidence": 1,
+          "successCount": 59,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:30:01.922Z",
+          "patterns": [
+            "a"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Поиск\")",
+          "role": "search",
+          "description": "text: \"Поиск\"",
+          "confidence": 0.8999999999999999,
+          "successCount": 3,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T16:59:33.538Z",
+          "patterns": [
+            "button:has-text(\"Поиск\")"
+          ]
+        },
+        {
+          "selector": "a:has-text(\"Перейти к вакансиям\")",
+          "role": "link",
+          "description": "text: \"Перейти к вакансиям\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:29:45.364Z",
+          "patterns": [
+            "a:has-text(\"Перейти к вакансиям\")",
+            "a:has-text(\"Резюме и профиль8\")"
+          ]
+        }
+      ],
+      "navigation": {
+        "toSearch": "https://hh.ru/search/vacancy?text=AI+инженер&area=1"
+      },
+      "popups": [],
+      "lastVisited": "2026-04-22T18:30:01.922Z",
+      "visitCount": 66
+    },
+    {
+      "url": "https://hh.ru/resume/8ebd2b62ff1044d4900039ed1f744f48516c6f",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Подобрали для вас 737 подходящих вакансий\")",
+          "role": "button",
+          "description": "text: \"Подобрали для вас 737 подходящих вакансий\"",
+          "confidence": 1,
+          "successCount": 38,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:30:29.970Z",
+          "patterns": [
+            "a:has-text(\"Подобрали для вас 737 подходящих вакансий\")",
+            "a:has-text(\"Подобрали для вас 736 подходящих вакансий\")",
+            "a:has-text(\"Подобрали для вас 734 подходящие вакансии\")",
+            "a:has-text(\"Подобрали для вас 732 подходящие вакансии\")",
+            "a:has-text(\"Подобрали для вас 730 подходящих вакансий\")",
+            "a:has-text(\"Подобрали для вас 735 подходящих вакансий\")",
+            "a:has-text(\"Подобрали для вас 733 подходящие вакансии\")",
+            "a:has-text(\"Подобрали для вас 741 подходящую вакансию\")",
+            "a:has-text(\"Подобрали для вас 743 подходящие вакансии\")",
+            "a:has-text(\"Подобрали для вас 742 подходящие вакансии\")",
+            "a:has-text(\"Подобрали для вас 744 подходящие вакансии\")",
+            "a:has-text(\"Подобрали для вас 740 подходящих вакансий\")",
+            "a:has-text(\"Подобрали для вас 738 подходящих вакансий\")",
+            "a:has-text(\"Подобрали для вас 731 подходящую вакансию\")",
+            "a:has-text(\"Подобрали для вас 729 подходящих вакансий\")",
+            "a:has-text(\"Подобрали для вас 727 подходящих вакансий\")",
+            "a:has-text(\"Подобрали для вас 726 подходящих вакансий\")",
+            "a:has-text(\"Подобрали для вас 725 подходящих вакансий\")",
+            "a:has-text(\"Подобрали для вас 723 подходящие вакансии\")",
+            "a:has-text(\"Подобрали для вас 722 подходящие вакансии\")",
+            "a:has-text(\"Подобрали для вас 719 подходящих вакансий\")",
+            "a:has-text(\"Подобрали для вас 718 подходящих вакансий\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Поиск\")",
+          "role": "search",
+          "description": "text: \"Поиск\"",
+          "confidence": 1,
+          "successCount": 9,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:24:23.535Z",
+          "patterns": [
+            "button:has-text(\"Поиск\")"
+          ]
+        }
+      ],
+      "navigation": {
+        "toSearch": "https://hh.ru/search/vacancy?text=AI-инженер&area=1&from=suggest_post"
+      },
+      "popups": [],
+      "lastVisited": "2026-04-22T18:30:29.970Z",
+      "visitCount": 52
+    },
+    {
+      "url": "https://hh.ru/vacancy/132176628",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T08:31:46.227Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "div"
+          ]
+        }
+      ],
+      "navigation": {
+        "toSearch": "https://hh.ru/search/vacancy?text=AI-инженер&area=1&from=suggest_post"
+      },
+      "popups": [],
+      "lastVisited": "2026-04-21T08:31:56.947Z",
+      "visitCount": 3
+    },
+    {
+      "url": "https://hh.ru/applicant/vacancy_response",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "[name=\"task_330321010_text\"]",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 1,
+          "successCount": 13,
+          "failureCount": 1,
+          "lastUsed": "2026-04-22T17:11:26.496Z",
+          "patterns": [
+            "[name=\"task_330321010_text\"]",
+            "[name=\"task_330321014_text\"]",
+            "[name=\"task_330321015_text\"]",
+            "textarea",
+            "[name=\"task_347701985_text\"]",
+            "[name=\"task_347701986_text\"]",
+            "[name=\"task_347701987_text\"]"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 1,
+          "successCount": 8,
+          "failureCount": 1,
+          "lastUsed": "2026-04-22T17:11:46.406Z",
+          "patterns": [
+            "button:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "div:has-text(\"Сопроводительное письмоДобавить\")",
+          "role": "add_to_cart",
+          "description": "text: \"Сопроводительное письмоДобавить\"",
+          "confidence": 0.9999999999999999,
+          "successCount": 4,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T17:11:10.201Z",
+          "patterns": [
+            "div:has-text(\"Сопроводительное письмоДобавить\")"
+          ]
+        },
+        {
+          "selector": "a:has-text(\"Резюме и профиль7\")",
+          "role": "link",
+          "description": "text: \"Резюме и профиль7\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T12:03:34.067Z",
+          "patterns": [
+            "a:has-text(\"Резюме и профиль7\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Поиск\")",
+          "role": "search",
+          "description": "text: \"Поиск\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T13:22:27.517Z",
+          "patterns": [
+            "button:has-text(\"Поиск\")"
+          ]
+        }
+      ],
+      "navigation": {
+        "toSearch": "https://hh.ru/search/vacancy?text=AI-инженер&resume=8ebd2b62ff1044d4900039ed1f744f48516c6f"
+      },
+      "popups": [],
+      "lastVisited": "2026-04-22T17:11:46.405Z",
+      "visitCount": 41
+    },
+    {
+      "url": "https://hh.ru/vacancy/131900522",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "button:has-text(\"Не сейчас\")",
+          "role": "button",
+          "description": "text: \"Не сейчас\"",
+          "confidence": 0.8999999999999999,
+          "successCount": 5,
+          "failureCount": 2,
+          "lastUsed": "2026-04-21T08:57:32.370Z",
+          "patterns": [
+            "button:has-text(\"Не сейчас\")",
+            "a:has-text(\"Откликнуться\")",
+            "[aria-label=\"Отмена\"]",
+            "button:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.19999999999999998,
+          "successCount": 0,
+          "failureCount": 2,
+          "lastUsed": "2026-04-21T08:55:46.509Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T08:56:51.758Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {
+        "toSearch": "https://hh.ru/search/vacancy?text=AI-инженер&area=1"
+      },
+      "popups": [],
+      "lastVisited": "2026-04-21T08:57:43.538Z",
+      "visitCount": 10
+    },
+    {
+      "url": "https://hh.ru/vacancy/131698281",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.6,
+          "successCount": 2,
+          "failureCount": 2,
+          "lastUsed": "2026-04-21T11:14:33.182Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Сгенерировать\")",
+            "button",
+            "button:has-text(\"Откликнуться\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-21T11:10:52.444Z",
+      "visitCount": 2
+    },
+    {
+      "url": "https://hh.ru/vacancy/131899024",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Младший Инженер по внедрению ИИз/п не указана\")",
+          "role": "link",
+          "description": "text: \"Младший Инженер по внедрению ИИз/п не указана\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T11:21:20.757Z",
+          "patterns": [
+            "a:has-text(\"Младший Инженер по внедрению ИИз/п не указана\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-21T11:21:20.756Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/vacancy/132159678",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T11:21:47.924Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        }
+      ],
+      "navigation": {
+        "toSearch": "https://hh.ru/search/vacancy?text=AI-инженер&area=1&experience=noExperience&experience=between1And3"
+      },
+      "popups": [],
+      "lastVisited": "2026-04-21T11:23:24.195Z",
+      "visitCount": 2
+    },
+    {
+      "url": "https://hh.ru/vacancy/132186535",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "button:has-text(\"Поиск\")",
+          "role": "search",
+          "description": "text: \"Поиск\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T11:27:46.985Z",
+          "patterns": [
+            "button:has-text(\"Поиск\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-21T11:27:46.984Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/resume/02cd9ddeff105e82590039ed1f64457a343064",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Мои резюме\")",
+          "role": "link",
+          "description": "text: \"Мои резюме\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T11:52:43.857Z",
+          "patterns": [
+            "a:has-text(\"Мои резюме\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Поиск\")",
+          "role": "search",
+          "description": "text: \"Поиск\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T12:00:33.937Z",
+          "patterns": [
+            "button:has-text(\"Поиск\")"
+          ]
+        },
+        {
+          "selector": "a:has-text(\"Подобрали для вас 1469 подходящих вакансий\")",
+          "role": "button",
+          "description": "text: \"Подобрали для вас 1469 подходящих вакансий\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T13:21:44.028Z",
+          "patterns": [
+            "a:has-text(\"Подобрали для вас 1469 подходящих вакансий\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-21T13:21:44.028Z",
+      "visitCount": 4
+    },
+    {
+      "url": "https://hh.ru/vacancy/131307537",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T11:55:42.809Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "a:has-text(\"Резюме и профиль7\")",
+          "role": "link",
+          "description": "text: \"Резюме и профиль7\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T11:56:12.545Z",
+          "patterns": [
+            "a:has-text(\"Резюме и профиль7\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-21T11:56:12.545Z",
+      "visitCount": 4
+    },
+    {
+      "url": "https://hh.ru/vacancy/132267086",
+      "pageType": "home",
+      "elements": [],
+      "navigation": {
+        "toSearch": "https://hh.ru/search/vacancy?text=AI-инженер&area=1"
+      },
+      "popups": [],
+      "lastVisited": "2026-04-21T12:01:39.689Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/vacancy/132341783",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T12:46:13.984Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "a:has-text(\"Резюме и профиль8\")",
+          "role": "link",
+          "description": "text: \"Резюме и профиль8\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T12:46:43.863Z",
+          "patterns": [
+            "a:has-text(\"Резюме и профиль8\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-21T12:46:43.863Z",
+      "visitCount": 2
+    },
+    {
+      "url": "https://hh.ru/vacancy/132155094",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.8999999999999999,
+          "successCount": 3,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T13:18:00.765Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "[aria-label=\"Отмена\"]"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.19999999999999998,
+          "successCount": 0,
+          "failureCount": 2,
+          "lastUsed": "2026-04-21T13:16:34.068Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "div:has-text(\"Python-разработчик80 000 ₽\")",
+          "role": "price",
+          "description": "text: \"Python-разработчик80 000 ₽\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T13:17:00.130Z",
+          "patterns": [
+            "div:has-text(\"Python-разработчик80 000 ₽\")"
+          ]
+        }
+      ],
+      "navigation": {
+        "toSearch": "https://hh.ru/search/vacancy?text=AI+инженер&from=suggest_post"
+      },
+      "popups": [],
+      "lastVisited": "2026-04-21T13:18:21.840Z",
+      "visitCount": 6
+    },
+    {
+      "url": "https://hh.ru/vacancy/132336442",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T13:25:27.712Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-21T13:25:27.712Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/vacancy/132179397",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T14:03:25.694Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.09999999999999998,
+          "successCount": 0,
+          "failureCount": 3,
+          "lastUsed": "2026-04-21T14:04:39.810Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-21T14:03:25.694Z",
+      "visitCount": 3
+    },
+    {
+      "url": "https://hh.ru/vacancy/132190678",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T10:58:15.741Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T10:57:41.395Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T10:58:00.595Z",
+          "patterns": [
+            "textarea"
+          ]
+        },
+        {
+          "selector": "a:has-text(\"Специалист по внедрению ИИот 200 000 ₽\")",
+          "role": "price",
+          "description": "text: \"Специалист по внедрению ИИот 200 000 ₽\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T10:58:30.823Z",
+          "patterns": [
+            "a:has-text(\"Специалист по внедрению ИИот 200 000 ₽\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T10:58:30.822Z",
+      "visitCount": 5
+    },
+    {
+      "url": "https://hh.ru/vacancy/132384684",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T10:59:55.652Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T10:59:21.527Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T10:59:40.117Z",
+          "patterns": [
+            "textarea"
+          ]
+        },
+        {
+          "selector": "a:has-text(\"Менеджер AI-проектов (Project Manager)от 90 000 ₽\")",
+          "role": "price",
+          "description": "text: \"Менеджер AI-проектов (Project Manager)от 90 000 ₽\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T11:00:08.457Z",
+          "patterns": [
+            "a:has-text(\"Менеджер AI-проектов (Project Manager)от 90 000 ₽\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T11:00:08.457Z",
+      "visitCount": 5
+    },
+    {
+      "url": "https://hh.ru/vacancy/132302813",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Методолог AI-продуктовот 80 000 ₽\")",
+          "role": "price",
+          "description": "text: \"Методолог AI-продуктовот 80 000 ₽\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T11:00:32.693Z",
+          "patterns": [
+            "a:has-text(\"Методолог AI-продуктовот 80 000 ₽\")"
+          ]
+        },
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "link",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T13:47:18.650Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T13:47:40.916Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T13:47:59.469Z",
+          "patterns": [
+            "textarea"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T13:48:35.437Z",
+          "patterns": [
+            "button:has-text(\"Откликнуться\")",
+            "button:has-text(\"Закрыть\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T13:48:35.437Z",
+      "visitCount": 6
+    },
+    {
+      "url": "https://hh.ru/vacancy/132323118",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T11:00:50.234Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T11:00:50.234Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/search/vacancy/advanced",
+      "pageType": "search",
+      "elements": [
+        {
+          "selector": "input",
+          "role": "unknown",
+          "description": "input element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T12:43:07.285Z",
+          "patterns": [
+            "input"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T12:43:07.285Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/vacancy/131991789",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "link",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T12:48:18.334Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T12:48:18.334Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/vacancy/131986957",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Резюме и профиль\")",
+          "role": "link",
+          "description": "text: \"Резюме и профиль\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T12:54:45.724Z",
+          "patterns": [
+            "a:has-text(\"Резюме и профиль\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T12:54:45.724Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/search/resume",
+      "pageType": "search",
+      "elements": [
+        {
+          "selector": "button:has-text(\"Вакансии\")",
+          "role": "button",
+          "description": "text: \"Вакансии\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:26:14.381Z",
+          "patterns": [
+            "button:has-text(\"Вакансии\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T18:26:14.381Z",
+      "visitCount": 2
+    },
+    {
+      "url": "https://hh.ru/vacancy/131040143",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.8999999999999999,
+          "successCount": 3,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T13:07:42.280Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "a:has-text(\"Резюме и профиль\")",
+          "role": "link",
+          "description": "text: \"Резюме и профиль\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T13:08:16.760Z",
+          "patterns": [
+            "a:has-text(\"Резюме и профиль\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T13:08:16.760Z",
+      "visitCount": 4
+    },
+    {
+      "url": "https://hh.ru/vacancy/132211315",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.8999999999999999,
+          "successCount": 3,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T13:18:40.342Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Откликнуться\")",
+            "button:has-text(\"Отправить\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T13:17:20.280Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T13:18:03.480Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T13:18:40.341Z",
+      "visitCount": 5
+    },
+    {
+      "url": "https://hh.ru/vacancy/131865305",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 1,
+          "successCount": 8,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T13:46:58.175Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Откликнуться\")",
+            "[aria-label=\"Отмена\"]",
+            "[aria-label=\"close\"]"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T13:43:37.179Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T13:46:58.175Z",
+      "visitCount": 9
+    },
+    {
+      "url": "https://hh.ru/vacancy/132094168",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:08:14.838Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:07:25.532Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:07:57.804Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T14:08:14.838Z",
+      "visitCount": 4
+    },
+    {
+      "url": "https://hh.ru/vacancy/131887780",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "button:has-text(\"Отклик другим резюме\")",
+          "role": "button",
+          "description": "text: \"Отклик другим резюме\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:15:57.700Z",
+          "patterns": [
+            "button:has-text(\"Отклик другим резюме\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:16:17.588Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:16:35.516Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T14:16:35.516Z",
+      "visitCount": 3
+    },
+    {
+      "url": "https://hh.ru/vacancy/130745739",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:21:58.060Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:21:19.741Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:21:43.006Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T14:21:58.059Z",
+      "visitCount": 4
+    },
+    {
+      "url": "https://hh.ru/vacancy/131292282",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.9999999999999999,
+          "successCount": 4,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:32:15.170Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Откликнуться\")",
+            "button:has-text(\"Скрыть эту вакансию\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:30:58.856Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:31:19.754Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T14:32:15.170Z",
+      "visitCount": 6
+    },
+    {
+      "url": "https://hh.ru/profile/resume/professional_role",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Резюме и профиль5\")",
+          "role": "link",
+          "description": "text: \"Резюме и профиль5\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:39:03.191Z",
+          "patterns": [
+            "a:has-text(\"Резюме и профиль5\")"
+          ]
+        },
+        {
+          "selector": "a:has-text(\"Поиск по вакансиям в Москве\")",
+          "role": "search",
+          "description": "text: \"Поиск по вакансиям в Москве\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:29:11.243Z",
+          "patterns": [
+            "a:has-text(\"Поиск по вакансиям в Москве\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T18:29:11.243Z",
+      "visitCount": 3
+    },
+    {
+      "url": "https://hh.ru/vacancy/131820366",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.8999999999999999,
+          "successCount": 3,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:45:57.886Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:45:40.716Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T14:46:13.826Z",
+      "visitCount": 6
+    },
+    {
+      "url": "https://hh.ru/vacancy/131537112",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:46:44.870Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T14:47:32.171Z",
+      "visitCount": 2
+    },
+    {
+      "url": "https://hh.ru/vacancy/131560605",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:48:32.725Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T14:48:32.725Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/vacancy/131665009",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.9999999999999999,
+          "successCount": 4,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:53:29.720Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Откликнуться\")",
+            "[aria-label=\"close\"]"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:52:09.323Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T14:52:31.896Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T14:53:29.720Z",
+      "visitCount": 6
+    },
+    {
+      "url": "https://hh.ru/employer/78638",
+      "pageType": "home",
+      "elements": [],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T14:53:43.132Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/vacancy/132393954",
+      "pageType": "home",
+      "elements": [],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T14:56:03.621Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/search/vacancy/map",
+      "pageType": "search",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Списком\")",
+          "role": "button",
+          "description": "text: \"Списком\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T15:01:33.263Z",
+          "patterns": [
+            "a:has-text(\"Списком\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T15:01:33.263Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/employer/2227671",
+      "pageType": "home",
+      "elements": [],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T15:23:55.014Z",
+      "visitCount": 2
+    },
+    {
+      "url": "https://hh.ru/vacancy/132137064",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.8999999999999999,
+          "successCount": 3,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T15:32:27.377Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Откликнуться\")",
+            "div"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T15:31:19.055Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T15:31:38.443Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T15:32:27.377Z",
+      "visitCount": 5
+    },
+    {
+      "url": "https://hh.ru/vacancy/132337618",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.8999999999999999,
+          "successCount": 3,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T15:34:02.191Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Все равно откликнуться\")",
+            "button:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T15:33:22.257Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T15:33:39.498Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T15:34:13.521Z",
+      "visitCount": 6
+    },
+    {
+      "url": "https://hh.ru/vacancy/132089165",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T15:35:42.919Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T15:35:03.391Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T15:35:21.681Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T15:36:54.428Z",
+      "visitCount": 5
+    },
+    {
+      "url": "https://hh.ru/vacancy/132284431",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "button:has-text(\"Отклик другим резюме\")",
+          "role": "button",
+          "description": "text: \"Отклик другим резюме\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T17:03:14.489Z",
+          "patterns": [
+            "button:has-text(\"Отклик другим резюме\")",
+            "button:has-text(\"Откликнуться повторно\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T17:02:39.429Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T17:02:58.719Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T17:03:30.201Z",
+      "visitCount": 5
+    },
+    {
+      "url": "https://hh.ru/vacancy/132371464",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.8999999999999999,
+          "successCount": 3,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T17:04:58.229Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Откликнуться\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T17:04:58.229Z",
+      "visitCount": 3
+    },
+    {
+      "url": "https://hh.ru/vacancy/132053096",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T17:07:57.268Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T17:09:27.586Z",
+      "visitCount": 5
+    },
+    {
+      "url": "https://hh.ru/vacancy/132202767",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T17:10:47.490Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T17:11:58.789Z",
+      "visitCount": 4
+    },
+    {
+      "url": "https://hh.ru/vacancy/132264056",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.8999999999999999,
+          "successCount": 3,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T17:13:58.875Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Откликнуться\")",
+            "button:has-text(\"Связаться\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T17:12:56.379Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T17:14:37.538Z",
+      "visitCount": 6
+    },
+    {
+      "url": "https://hh.ru/vacancy/132039009",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.8999999999999999,
+          "successCount": 3,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T17:51:21.674Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Перейти\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T17:50:26.210Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T17:51:21.674Z",
+      "visitCount": 6
+    },
+    {
+      "url": "https://hh.ru/vacancy/132382526",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Создать резюме\")",
+          "role": "button",
+          "description": "text: \"Создать резюме\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:28:45.096Z",
+          "patterns": [
+            "a:has-text(\"Создать резюме\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T18:28:45.096Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/services",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Резюме и профиль8\")",
+          "role": "link",
+          "description": "text: \"Резюме и профиль8\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:29:30.722Z",
+          "patterns": [
+            "a:has-text(\"Резюме и профиль8\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T18:29:30.722Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/applicant/negotiations",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "button:has-text(\"Поиск\")",
+          "role": "search",
+          "description": "text: \"Поиск\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:33:11.471Z",
+          "patterns": [
+            "button:has-text(\"Поиск\")"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T18:33:11.471Z",
+      "visitCount": 1
+    },
+    {
+      "url": "https://hh.ru/vacancy/132358041",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.8999999999999999,
+          "successCount": 3,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:36:19.770Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")",
+            "button:has-text(\"Откликнуться\")",
+            "[aria-label=\"Скрыть\"]"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:35:17.692Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:35:41.173Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T18:36:35.481Z",
+      "visitCount": 6
+    },
+    {
+      "url": "https://hh.ru/vacancy/132348027",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "a:has-text(\"Откликнуться\")",
+          "role": "button",
+          "description": "text: \"Откликнуться\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:37:13.029Z",
+          "patterns": [
+            "a:has-text(\"Откликнуться\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить сопроводительное\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить сопроводительное\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:37:32.236Z",
+          "patterns": [
+            "button:has-text(\"Добавить сопроводительное\")"
+          ]
+        },
+        {
+          "selector": "textarea",
+          "role": "unknown",
+          "description": "textarea element",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:37:54.786Z",
+          "patterns": [
+            "textarea"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T18:37:54.786Z",
+      "visitCount": 3
+    }
+  ],
+  "commonPatterns": {
+    "addToCartButton": [
+      "[aria-label=\"Добавить в избранное\"]",
+      "[aria-label=\"Добавить в избранное\"]",
+      "[aria-label=\"Добавить в избранное\"]",
+      "[aria-label=\"Добавить в избранное\"]"
+    ]
+  },
+  "version": 1,
+  "createdAt": "2026-04-21T08:22:52.533Z",
+  "updatedAt": "2026-04-22T18:37:54.786Z"
+}

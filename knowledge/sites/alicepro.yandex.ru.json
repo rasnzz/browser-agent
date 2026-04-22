@@ -1,0 +1,32 @@
+{
+  "domain": "alicepro.yandex.ru",
+  "name": "yandex",
+  "pages": [
+    {
+      "url": "https://alicepro.yandex.ru/expert",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "[aria-label=\"Почта\"]",
+          "role": "link",
+          "description": "text: \"Почта\", aria: \"Почта\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T09:04:09.128Z",
+          "patterns": [
+            "[aria-label=\"Почта\"]"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-21T09:04:20.592Z",
+      "visitCount": 2
+    }
+  ],
+  "commonPatterns": {},
+  "version": 1,
+  "createdAt": "2026-04-21T09:04:09.128Z",
+  "updatedAt": "2026-04-21T09:04:20.592Z"
+}

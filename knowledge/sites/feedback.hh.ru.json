@@ -1,0 +1,19 @@
+{
+  "domain": "feedback.hh.ru",
+  "name": "hh",
+  "pages": [
+    {
+      "url": "https://feedback.hh.ru/knowledge-base/article/5951",
+      "pageType": "home",
+      "elements": [],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T14:32:28.061Z",
+      "visitCount": 1
+    }
+  ],
+  "commonPatterns": {},
+  "version": 1,
+  "createdAt": "2026-04-22T14:32:28.061Z",
+  "updatedAt": "2026-04-22T14:32:28.061Z"
+}

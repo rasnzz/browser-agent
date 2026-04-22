@@ -1,0 +1,19 @@
+{
+  "domain": "",
+  "name": "",
+  "pages": [
+    {
+      "url": "nullblank",
+      "pageType": "home",
+      "elements": [],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T18:15:49.489Z",
+      "visitCount": 141
+    }
+  ],
+  "commonPatterns": {},
+  "version": 1,
+  "createdAt": "2026-04-22T07:29:29.210Z",
+  "updatedAt": "2026-04-22T18:15:49.490Z"
+}

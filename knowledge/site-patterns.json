@@ -1,0 +1,132 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-04-20T17:04:15.276Z",
+  "sites": {
+    "lavka.yandex.ru": {
+      "name": "Яндекс Лавка",
+      "patterns": {
+        "addToCartButton": [
+          "button[class*='add']",
+          "button[class*='plus']",
+          "[class*='UiKitButton']",
+          "button:has-text('Добавить')",
+          "button:has-text('+')"
+        ],
+        "productCard": [
+          "[class*='ProductCard']",
+          "[class*='fullcard']",
+          "[class*='ItemCard']"
+        ],
+        "cartButton": [
+          "[class*='cart']",
+          "[class*='basket']",
+          "button:has-text('Корзина')"
+        ],
+        "searchInput": [
+          "input[type='search']",
+          "input[placeholder*='Поиск']",
+          "[class*='search'] input"
+        ],
+        "categoryNav": [
+          "nav [class*='category']",
+          "aside [class*='category']",
+          "[class*='CategoryList']"
+        ]
+      },
+      "workflow": {
+        "addToCart": [
+          "1. Найти товар на странице или через поиск",
+          "2. Кликнуть на карточку товара",
+          "3. Дождаться открытия popup (UiKitProductFullCard)",
+          "4. Найти кнопку 'Добавить' внутри popup",
+          "5. Кликнуть на кнопку добавления"
+        ]
+      },
+      "knownIssues": [
+        "Popup может не определяться сразу - нужно ждать 800-1500ms",
+        "Кнопки могут быть span внутри button",
+        "Цены могут быть кликабельными - избегать их"
+      ]
+    },
+    "eda.yandex.ru": {
+      "name": "Яндекс Еда",
+      "patterns": {
+        "addToCartButton": [
+          "button[class*='UiKitButton']",
+          "button:has-text('Добавить')",
+          "button:has-text('В корзину')",
+          "[class*='add']"
+        ],
+        "productCard": [
+          "[class*='ProductCard']",
+          "[class*='ItemCard']",
+          "[class*='fullcard']"
+        ],
+        "restaurantCard": [
+          "[class*='PlaceCard']",
+          "[class*='RestaurantCard']"
+        ],
+        "searchInput": [
+          "input[type='search']",
+          "input[placeholder*='Поиск']",
+          "[class*='SearchInput']"
+        ]
+      },
+      "workflow": {
+        "orderFood": [
+          "1. Найти ресторан через поиск или категории",
+          "2. Открыть меню ресторана",
+          "3. Найти нужное блюдо",
+          "4. Кликнуть на блюдо для открытия карточки",
+          "5. Нажать 'Добавить' в popup",
+          "6. Перейти в корзину для оформления"
+        ]
+      }
+    },
+    "mail.yandex.ru": {
+      "name": "Яндекс Почта",
+      "patterns": {
+        "emailItem": [
+          "[class*='mail']",
+          "[class*='message']",
+          "[class*='thread']",
+          "[role='listitem']"
+        ],
+        "composeButton": [
+          "button:has-text('Написать')",
+          "[class*='compose']"
+        ],
+        "searchInput": [
+          "input[type='search']",
+          "input[placeholder*='Поиск']"
+        ]
+      }
+    }
+  },
+  "globalPatterns": {
+    "popup": {
+      "classPatterns": [
+        "modal", "Modal", "popup", "Popup", "dialog", "Dialog",
+        "overlay", "Overlay", "fullcard", "FullCard", "drawer", "Drawer",
+        "sheet", "Sheet", "ProductCard", "ItemCard", "backdrop", "Backdrop"
+      ],
+      "cssRules": [
+        "position: fixed + z-index > 50",
+        "position: absolute + z-index > 50",
+        "backdrop-filter: blur"
+      ],
+      "sizeThreshold": "30% of viewport"
+    },
+    "addToCartButtons": {
+      "textPatterns": [
+        "Добавить", "В корзину", "Купить", "Add", "Add to cart", "Buy", "+"
+      ],
+      "classPatterns": [
+        "add", "plus", "cart", "buy", "basket", "order"
+      ],
+      "avoidPatterns": [
+        "price", "cost", "₽", "руб"
+      ]
+    }
+  }
+}

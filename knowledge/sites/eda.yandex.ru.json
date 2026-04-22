@@ -1,0 +1,672 @@
+{
+  "domain": "eda.yandex.ru",
+  "name": "yandex",
+  "pages": [
+    {
+      "url": "https://eda.yandex.ru/orenburg",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "#id_1",
+          "role": "unknown",
+          "description": "text: \"Искать в Еде\", aria: \"Искать в Еде\", placeholder: \"Искать в Еде\"",
+          "confidence": 1,
+          "successCount": 59,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:16:01.813Z",
+          "patterns": [
+            "#id_1",
+            "[aria-label=\"Искать в Еде\"]"
+          ]
+        },
+        {
+          "selector": "a",
+          "role": "link",
+          "description": "text: \"Pomodoro Royal4.8 (498)40 – 50 мин5% баллами−10% д\"",
+          "confidence": 1,
+          "successCount": 6,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T09:40:36.300Z",
+          "patterns": [
+            "a",
+            "[aria-label=\"Логотип Яндекс Еды\"]",
+            "[aria-label=\"Пицца\"]"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Да\")",
+          "role": "button",
+          "description": "text: \"Да\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 3,
+          "failureCount": 1,
+          "lastUsed": "2026-04-22T09:56:59.639Z",
+          "patterns": [
+            "button:has-text(\"Да\")",
+            "button:has-text(\"Найти\")",
+            "button"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Заказать\")",
+          "role": "checkout",
+          "description": "text: \"Заказать\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T09:31:44.829Z",
+          "patterns": [
+            "button:has-text(\"Заказать\")"
+          ]
+        }
+      ],
+      "navigation": {
+        "toSearch": "https://eda.yandex.ru/orenburg/search?query=%D0%BF%D0%B8%D1%86%D1%86%D0%B0%204%20%D1%81%D1%8B%D1%80%D0%B0"
+      },
+      "popups": [],
+      "lastVisited": "2026-04-22T18:16:22.065Z",
+      "visitCount": 143
+    },
+    {
+      "url": "https://eda.yandex.ru/search",
+      "pageType": "search",
+      "elements": [
+        {
+          "selector": "[aria-label=\"Конструктор Ресторан Бургер Кинг, 2049.99 ₽, 278 г\"]",
+          "role": "price",
+          "description": "text: \"Конструктор Ресторан Бургер Кинг, 2049.99 ₽, 278 г\", aria: \"Конструктор Ресторан Бургер Кинг, 2049.99 ₽, 278 г\"",
+          "confidence": 1,
+          "successCount": 43,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:16:36.396Z",
+          "patterns": [
+            "[aria-label=\"Конструктор Ресторан Бургер Кинг, 2049.99 ₽, 278 г\"]",
+            "[aria-label=\"Четыре сыра Пицца Средняя, 772.2 ₽, 662 г\"]",
+            "[aria-label=\"Четыре сыра Пицца Маленькая, 571.5 ₽, 426 г\"]",
+            "[aria-label=\"Четыре сыра Пицца Большая, 948.6 ₽, 820 г\"]",
+            "[aria-label=\"Пицца Zotman pizza Римская Четыре сыра 295 г, 490 ₽, 295 г\"]",
+            "[aria-label=\"Пицца Четыре сыра, 899 ₽, 450 г\"]",
+            "[aria-label=\"Четыре сыра, 775 ₽, 400 г\"]",
+            "div:has-text(\"-10%571,50 ₽635 ₽Четыре сыра Пицца Маленькая426 г\")"
+          ]
+        },
+        {
+          "selector": "a",
+          "role": "link",
+          "description": "text: \"Кусям4.7 (1700+)·35 – 45 мин5% баллами−10% для вас\"",
+          "confidence": 0.9999999999999999,
+          "successCount": 4,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T09:31:27.744Z",
+          "patterns": [
+            "a",
+            "[aria-label=\"Логотип Яндекс Еды\"]"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Отмена\")",
+          "role": "button",
+          "description": "text: \"Отмена\"",
+          "confidence": 1,
+          "successCount": 9,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T09:39:25.415Z",
+          "patterns": [
+            "button:has-text(\"Отмена\")",
+            "button:has-text(\"Дом\")",
+            "button:has-text(\"Укажите адрес\")",
+            "button:has-text(\"Сходить\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Заказать\")",
+          "role": "checkout",
+          "description": "text: \"Заказать\"",
+          "confidence": 1,
+          "successCount": 8,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T09:38:12.908Z",
+          "patterns": [
+            "button:has-text(\"Заказать\")"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить\"",
+          "confidence": 0.8999999999999999,
+          "successCount": 3,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T07:45:25.701Z",
+          "patterns": [
+            "button:has-text(\"Добавить\")",
+            "[aria-label=\"В корзину\"]"
+          ]
+        },
+        {
+          "selector": "[aria-label=\"Искать в Еде\"]",
+          "role": "unknown",
+          "description": "text: \"пицца четыре сыра\", aria: \"Искать в Еде\", placeholder: \"Искать в Еде\"",
+          "confidence": 1,
+          "successCount": 5,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T09:35:38.289Z",
+          "patterns": [
+            "[aria-label=\"Искать в Еде\"]"
+          ]
+        }
+      ],
+      "navigation": {
+        "toSearch": "https://eda.yandex.ru/search?query=%D0%BF%D0%B8%D1%86%D1%86%D0%B0%20%D1%87%D0%B5%D1%82%D1%8B%D1%80%D0%B5%20%D1%81%D1%8B%D1%80%D0%B0"
+      },
+      "popups": [],
+      "lastVisited": "2026-04-22T18:16:36.395Z",
+      "visitCount": 173
+    },
+    {
+      "url": "https://eda.yandex.ru/r/burger_king_ynrku",
+      "pageType": "product",
+      "elements": [
+        {
+          "selector": "button:has-text(\"Добавить\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить\"",
+          "confidence": 0.6,
+          "successCount": 1,
+          "failureCount": 1,
+          "lastUsed": "2026-04-21T09:10:01.127Z",
+          "patterns": [
+            "button:has-text(\"Добавить\")",
+            "[aria-label=\"В корзину\"]"
+          ]
+        },
+        {
+          "selector": "[aria-label=\"3 Бургера со скидкой, 979.99 ₽, 834 г\"]",
+          "role": "price",
+          "description": "text: \"3 Бургера со скидкой, 979.99 ₽, 834 г\", aria: \"3 Бургера со скидкой, 979.99 ₽, 834 г\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T09:09:39.307Z",
+          "patterns": [
+            "[aria-label=\"3 Бургера со скидкой, 979.99 ₽, 834 г\"]"
+          ]
+        },
+        {
+          "selector": "[aria-label=\"Увеличить\"]",
+          "role": "button",
+          "description": "text: \"Увеличить\", aria: \"Увеличить\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T09:10:18.011Z",
+          "patterns": [
+            "[aria-label=\"Увеличить\"]"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-21T09:10:18.010Z",
+      "visitCount": 4
+    },
+    {
+      "url": "https://eda.yandex.ru/r/klan_ogna",
+      "pageType": "product",
+      "elements": [
+        {
+          "selector": "[aria-label=\"Четыре сыра Пицца Большая, 948.6 ₽, 820 г · 2054 ккал\"]",
+          "role": "price",
+          "description": "text: \"Четыре сыра Пицца Большая, 948.6 ₽, 820 г · 2054 к\", aria: \"Четыре сыра Пицца Большая, 948.6 ₽, 820 г · 2054 ккал\"",
+          "confidence": 1,
+          "successCount": 48,
+          "failureCount": 2,
+          "lastUsed": "2026-04-22T18:17:47.719Z",
+          "patterns": [
+            "[aria-label=\"Четыре сыра Пицца Большая, 948.6 ₽, 820 г · 2054 ккал\"]",
+            "[aria-label=\"Соус BBQ, Цена 64,80 ₽ вместо 72 ₽, 30г\"]",
+            "[aria-label=\"Добрый Кола, Цена 173,70 ₽ вместо 193 ₽, 1л\"]",
+            "[aria-label=\"Четыре сыра Пицца Средняя, 772.2 ₽, 662 г · 1668 ккал\"]",
+            "[aria-label=\"Четыре сыра Пицца Средняя, Цена 772,20 ₽ вместо 858 ₽, 662г\"]",
+            "div",
+            "[aria-label=\"Добрый Кола, 143.1 ₽, 500 мл\"]",
+            "[aria-label=\"Добрый Кола, Цена 173,70 ₽ вместо 193 ₽, 1 л\"]",
+            "[aria-label=\"Добрый Лимон-Лайм Газ 1л, 151.2 ₽, 1 л\"]",
+            "[aria-label=\"Морс, 107.1 ₽, 500 мл\"]",
+            "[aria-label=\"Добрый Лимон-Лайм Газ 1л, Цена 151,20 ₽ вместо 168 ₽, 1 л\"]",
+            "[aria-label=\"Вода BonAqua Газированная, 99.9 ₽, 500 мл\"]",
+            "[aria-label=\"Добрый Апельсин, 143.1 ₽, 500 мл\"]"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Добавить\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить\"",
+          "confidence": 1,
+          "successCount": 63,
+          "failureCount": 2,
+          "lastUsed": "2026-04-22T18:18:03.789Z",
+          "patterns": [
+            "button:has-text(\"Добавить\")",
+            "[aria-label=\"В корзину\"]",
+            "div"
+          ]
+        },
+        {
+          "selector": "#id_1",
+          "role": "unknown",
+          "description": "text: \"Искать в ресторане\", aria: \"Искать в ресторане\", placeholder: \"Искать в ресторане\"",
+          "confidence": 1,
+          "successCount": 9,
+          "failureCount": 1,
+          "lastUsed": "2026-04-22T13:37:11.089Z",
+          "patterns": [
+            "#id_1",
+            "#id_2",
+            "div:has-text(\"четыре сыра тонкое\")",
+            "[aria-label=\"Искать в ресторане\"]",
+            "div:has-text(\"четыре сыра оригинальное\")",
+            "span:has-text(\"Четыре сыра Пицца Большая\")"
+          ]
+        },
+        {
+          "selector": "[aria-label=\"Корзина 1187.1 ₽\"]",
+          "role": "cart",
+          "description": "text: \"Далее1187,1 ₽\", aria: \"Корзина 1187.1 ₽\"",
+          "confidence": 1,
+          "successCount": 7,
+          "failureCount": 2,
+          "lastUsed": "2026-04-22T17:43:39.452Z",
+          "patterns": [
+            "[aria-label=\"Корзина 1187.1 ₽\"]",
+            "[aria-label=\"Корзина 948.6 ₽\"]",
+            "[aria-label=\"Корзина 1897.2 ₽\"]",
+            "[aria-label=\"Корзина 1091.7 ₽\"]",
+            "[aria-label=\"Корзина 915.3000000000001 ₽\"]",
+            "[aria-label=\"Корзина 1099.8 ₽\"]",
+            "[aria-label=\"Корзина 1055.7 ₽\"]"
+          ]
+        },
+        {
+          "selector": "button:has-text(\"Отмена\")",
+          "role": "button",
+          "description": "text: \"Отмена\"",
+          "confidence": 1,
+          "successCount": 29,
+          "failureCount": 2,
+          "lastUsed": "2026-04-22T18:17:28.977Z",
+          "patterns": [
+            "button:has-text(\"Отмена\")",
+            "[aria-label=\"Закрыть модальное окно\"]",
+            "button",
+            "[aria-label=\"Увеличить\"]",
+            "button:has-text(\"Пицца\")",
+            "button:has-text(\"Напитки\")"
+          ]
+        }
+      ],
+      "navigation": {
+        "toSearch": "https://eda.yandex.ru/search?query=%D0%BF%D0%B8%D1%86%D1%86%D0%B0%20%D1%87%D0%B5%D1%82%D1%8B%D1%80%D0%B5%20%D1%81%D1%8B%D1%80%D0%B0"
+      },
+      "popups": [],
+      "lastVisited": "2026-04-22T18:18:42.567Z",
+      "visitCount": 217
+    },
+    {
+      "url": "https://eda.yandex.ru/r/pomodoro",
+      "pageType": "product",
+      "elements": [
+        {
+          "selector": "[aria-label=\"Назад\"]",
+          "role": "button",
+          "description": "text: \"Назад\", aria: \"Назад\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-21T15:04:37.656Z",
+          "patterns": [
+            "[aria-label=\"Назад\"]"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-21T15:29:24.899Z",
+      "visitCount": 31
+    },
+    {
+      "url": "https://eda.yandex.ru/moscow",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "#id_1",
+          "role": "unknown",
+          "description": "text: \"Искать в Еде\", aria: \"Искать в Еде\", placeholder: \"Искать в Еде\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T08:05:42.914Z",
+          "patterns": [
+            "#id_1"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T08:05:53.453Z",
+      "visitCount": 4
+    },
+    {
+      "url": "https://eda.yandex.ru/r/scast_a_radosti",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "button:has-text(\"Добавить\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T08:12:07.910Z",
+          "patterns": [
+            "button:has-text(\"Добавить\")"
+          ]
+        },
+        {
+          "selector": "[aria-label=\"Корзина 899 ₽\"]",
+          "role": "cart",
+          "description": "text: \"Далее899 ₽\", aria: \"Корзина 899 ₽\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T08:12:27.411Z",
+          "patterns": [
+            "[aria-label=\"Корзина 899 ₽\"]"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T08:12:27.411Z",
+      "visitCount": 2
+    },
+    {
+      "url": "https://eda.yandex.ru/checkout",
+      "pageType": "checkout",
+      "elements": [
+        {
+          "selector": "[aria-label=\"Оплатить 795.00 ₽\"]",
+          "role": "price",
+          "description": "text: \"Оплатить\", aria: \"Оплатить 795.00 ₽\"",
+          "confidence": 0.8999999999999999,
+          "successCount": 3,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T12:39:33.023Z",
+          "patterns": [
+            "[aria-label=\"Оплатить 795.00 ₽\"]",
+            "[aria-label=\"Оплатить 995.60 ₽\"]",
+            "[aria-label=\"Оплатить 1145.70 ₽\"]"
+          ]
+        },
+        {
+          "selector": "[aria-label=\"Закрыть модальное окно\"]",
+          "role": "button",
+          "description": "text: \"Закрыть модальное окно\", aria: \"Закрыть модальное окно\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T12:39:53.672Z",
+          "patterns": [
+            "[aria-label=\"Закрыть модальное окно\"]"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T17:44:13.920Z",
+      "visitCount": 10
+    },
+    {
+      "url": "https://eda.yandex.ru/r/mama_krasnodar",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "button:has-text(\"Добавить\")",
+          "role": "add_to_cart",
+          "description": "text: \"Добавить\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T09:01:38.591Z",
+          "patterns": [
+            "button:has-text(\"Добавить\")",
+            "[aria-label=\"В корзину\"]"
+          ]
+        },
+        {
+          "selector": "[aria-label=\"Корзина 775 ₽\"]",
+          "role": "cart",
+          "description": "text: \"Далее775 ₽\", aria: \"Корзина 775 ₽\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T09:01:59.489Z",
+          "patterns": [
+            "[aria-label=\"Корзина 775 ₽\"]"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T09:01:59.488Z",
+      "visitCount": 7
+    },
+    {
+      "url": "https://eda.yandex.ru/r/lebovski_picca_i_bouling_rlgot",
+      "pageType": "product",
+      "elements": [
+        {
+          "selector": "button:has-text(\"Пицца из дровяной печи\")",
+          "role": "button",
+          "description": "text: \"Пицца из дровяной печи\"",
+          "confidence": 0.7999999999999999,
+          "successCount": 2,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T09:41:09.980Z",
+          "patterns": [
+            "button:has-text(\"Пицца из дровяной печи\")"
+          ]
+        },
+        {
+          "selector": "[aria-label=\"В корзину\"]",
+          "role": "add_to_cart",
+          "description": "text: \"В корзину\", aria: \"В корзину\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T09:41:38.522Z",
+          "patterns": [
+            "[aria-label=\"В корзину\"]"
+          ]
+        },
+        {
+          "selector": "[aria-label=\"Корзина 730 ₽\"]",
+          "role": "cart",
+          "description": "text: \"Далее730 ₽\", aria: \"Корзина 730 ₽\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T09:41:52.383Z",
+          "patterns": [
+            "[aria-label=\"Корзина 730 ₽\"]"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T09:41:52.383Z",
+      "visitCount": 5
+    }
+  ],
+  "commonPatterns": {
+    "addToCartButton": [
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]",
+      "[aria-label=\"Добавить в подборку\"]"
+    ]
+  },
+  "version": 1,
+  "createdAt": "2026-04-21T09:08:07.594Z",
+  "updatedAt": "2026-04-22T18:18:42.568Z"
+}

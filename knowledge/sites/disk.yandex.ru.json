@@ -1,0 +1,32 @@
+{
+  "domain": "disk.yandex.ru",
+  "name": "yandex",
+  "pages": [
+    {
+      "url": "https://disk.yandex.ru/notes/310249954_1_834",
+      "pageType": "home",
+      "elements": [
+        {
+          "selector": "[aria-label=\"Почта\"]",
+          "role": "link",
+          "description": "text: \"Почта\", aria: \"Почта\"",
+          "confidence": 0.7,
+          "successCount": 1,
+          "failureCount": 0,
+          "lastUsed": "2026-04-22T18:06:21.127Z",
+          "patterns": [
+            "[aria-label=\"Почта\"]"
+          ]
+        }
+      ],
+      "navigation": {},
+      "popups": [],
+      "lastVisited": "2026-04-22T18:06:21.127Z",
+      "visitCount": 1
+    }
+  ],
+  "commonPatterns": {},
+  "version": 1,
+  "createdAt": "2026-04-22T18:06:21.127Z",
+  "updatedAt": "2026-04-22T18:06:21.127Z"
+}

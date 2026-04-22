@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+
+# Browser data
+.browser-profile/
+browser-data/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+
+# Temporary files
+*.tmp
+.cache/
+
+# Python (legacy)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Copied projects (не коммитим исходники)
+BrowserAgent-main/
+VoxulantAI-main/
